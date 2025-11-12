@@ -1,0 +1,227 @@
+[
+  {
+    "citation_id": "RBI/2024-25/21",
+    "circular_ref": "DoR.MCS.REC.21/01.01.001/2024-25",
+    "topic": "Fair Practices Code for Lenders",
+    "status": "active",
+    "date": "2024-07-01",
+    "key_provision": "All lenders must communicate reasons for rejection of loan applications in writing to the borrower",
+    "category": "lending_practices"
+  },
+  {
+    "citation_id": "RBI/2023-24/85",
+    "circular_ref": "DoR.FIN.REC.85/03.10.038/2023-24",
+    "topic": "Key Fact Statement for Retail and MSME Loans",
+    "status": "active",
+    "date": "2023-10-01",
+    "key_provision": "Regulated entities must provide a Key Fact Statement containing annual percentage rate and all charges before loan execution",
+    "category": "transparency"
+  },
+  {
+    "citation_id": "RBI/2022-23/142",
+    "circular_ref": "DOR.CRE.REC.68/21.04.048/2022-23",
+    "topic": "Digital Lending Guidelines",
+    "status": "active",
+    "date": "2022-09-02",
+    "key_provision": "All lending must be done through regulated entities only; digital lending apps must disclose the name of the bank or NBFC",
+    "category": "digital_lending"
+  },
+  {
+    "citation_id": "RBI/2007-08/254",
+    "circular_ref": "DBOD.Leg.No.BC.73/09.07.005/2007-08",
+    "topic": "Guidelines on Fair Practices Code for NBFCs",
+    "status": "active",
+    "date": "2007-03-26",
+    "key_provision": "NBFCs must convey in writing reasons for rejection of loan applications within stipulated time",
+    "category": "lending_practices"
+  },
+  {
+    "citation_id": "RBI/2022-23/26",
+    "circular_ref": "DoR.CRE.REC.No.26/08.12.001/2022-23",
+    "topic": "Loans and Advances - Statutory and Other Restrictions",
+    "status": "active",
+    "date": "2022-04-01",
+    "key_provision": "Banks must not discriminate borrowers on grounds of gender, caste, or religion in lending decisions",
+    "category": "non_discrimination"
+  },
+  {
+    "citation_id": "RBI/2014-15/529",
+    "circular_ref": "DBR.No.Leg.BC.78/09.07.005/2014-15",
+    "topic": "Comprehensive Guidelines on Derivatives",
+    "status": "active",
+    "date": "2015-03-26",
+    "key_provision": "Banks must ensure suitability and appropriateness of derivative products offered to users",
+    "category": "risk_management"
+  },
+  {
+    "citation_id": "RBI/2021-22/112",
+    "circular_ref": "DoR.FIN.REC.76/03.10.038/2021-22",
+    "topic": "Scale Based Regulation for NBFCs",
+    "status": "active",
+    "date": "2021-10-22",
+    "key_provision": "NBFCs classified into four layers based on size, with proportionate regulatory requirements",
+    "category": "regulation_framework"
+  },
+  {
+    "citation_id": "RBI/2023-24/53",
+    "circular_ref": "DOR.STR.REC.53/21.04.048/2023-24",
+    "topic": "Income Recognition and Asset Classification Norms",
+    "status": "active",
+    "date": "2023-09-12",
+    "key_provision": "NPA classification norms: 90 days past due for commercial banks; asset quality review requirements",
+    "category": "asset_classification"
+  },
+  {
+    "citation_id": "RBI/2011-12/469",
+    "circular_ref": "RPCD.FID.BC.No.76/12.01.033/2011-12",
+    "topic": "Priority Sector Lending Guidelines",
+    "status": "active",
+    "date": "2012-04-20",
+    "key_provision": "Banks must allocate 40% of adjusted net bank credit to priority sectors including agriculture and MSMEs",
+    "category": "priority_lending"
+  },
+  {
+    "citation_id": "RBI/2015-16/20",
+    "circular_ref": "DBR.No.BC.25/08.12.014/2015-16",
+    "topic": "Framework for Revitalising Distressed Assets",
+    "status": "superseded",
+    "date": "2015-06-08",
+    "key_provision": "Strategic Debt Restructuring scheme allowing banks to convert debt to equity in stressed borrowers",
+    "category": "stressed_assets"
+  },
+  {
+    "citation_id": "RBI/2020-21/16",
+    "circular_ref": "DOR.No.BP.BC/3/21.04.048/2020-21",
+    "topic": "Resolution Framework for COVID-19 Related Stress",
+    "status": "expired",
+    "date": "2020-08-06",
+    "key_provision": "One-time restructuring window for borrowers affected by COVID-19 with maximum 2 years extension",
+    "category": "covid_relief"
+  },
+  {
+    "citation_id": "RBI/2019-20/170",
+    "circular_ref": "DOR.No.BP.BC.34/21.04.048/2019-20",
+    "topic": "Prudential Framework for Resolution of Stressed Assets",
+    "status": "active",
+    "date": "2019-06-07",
+    "key_provision": "Banks must recognize incipient stress and implement resolution plans early; 30-day review period for defaults",
+    "category": "stressed_assets"
+  },
+  {
+    "citation_id": "RBI/2016-17/45",
+    "circular_ref": "DBR.No.Dir.BC.10/13.03.00/2016-17",
+    "topic": "Master Direction on Know Your Customer",
+    "status": "active",
+    "date": "2016-02-25",
+    "key_provision": "Banks must verify customer identity through officially valid documents; periodic KYC updates mandatory",
+    "category": "compliance"
+  },
+  {
+    "citation_id": "RBI/2024-25/45",
+    "circular_ref": "DoR.CRE.REC.45/13.03.00/2024-25",
+    "topic": "Responsible Lending Conduct",
+    "status": "active",
+    "date": "2024-10-01",
+    "key_provision": "Lenders must assess repayment capacity of borrower; must not grant loans that lead to over-indebtedness",
+    "category": "lending_practices"
+  },
+  {
+    "citation_id": "RBI/2018-19/71",
+    "circular_ref": "DCBR.BPD.(PCB).MC.No.8/09.09.003/2018-19",
+    "topic": "Interest Rate on Advances",
+    "status": "active",
+    "date": "2018-09-01",
+    "key_provision": "Interest rates charged by banks must be transparent and linked to external benchmark from October 2019",
+    "category": "interest_rates"
+  },
+  {
+    "citation_id": "RBI/2021-22/158",
+    "circular_ref": "DoS.CO.CSITE.SEC.No.1852/31.01.015/2021-22",
+    "topic": "Cyber Security Framework for Banks",
+    "status": "active",
+    "date": "2022-03-01",
+    "key_provision": "Banks must implement comprehensive cyber security policies including data protection and incident reporting",
+    "category": "cybersecurity"
+  },
+  {
+    "citation_id": "RBI/2023-24/110",
+    "circular_ref": "DoR.CRE.REC.No.110/08.12.001/2023-24",
+    "topic": "Risk Weights on Consumer Credit",
+    "status": "active",
+    "date": "2023-11-16",
+    "key_provision": "Risk weights on consumer credit and bank credit to NBFCs increased by 25 percentage points",
+    "category": "risk_management"
+  },
+  {
+    "citation_id": "RBI/2015-16/275",
+    "circular_ref": "DBOD.No.BP.BC.1/21.06.201/2015-16",
+    "topic": "Basel III Capital Regulations",
+    "status": "active",
+    "date": "2015-07-01",
+    "key_provision": "Banks must maintain minimum Common Equity Tier 1 of 5.5%, Tier 1 of 7%, and total capital adequacy of 9%",
+    "category": "capital_adequacy"
+  },
+  {
+    "citation_id": "RBI/2019-20/88",
+    "circular_ref": "FIDD.GSSD.BC.No.09/09.16.003/2019-20",
+    "topic": "Financial Inclusion - Access to Banking Services",
+    "status": "active",
+    "date": "2019-09-05",
+    "key_provision": "Banks cannot deny basic banking services to any person for want of minimum balance; first-time borrowers not to be rejected solely for lack of credit history",
+    "category": "financial_inclusion"
+  },
+  {
+    "citation_id": "RBI/2017-18/15",
+    "circular_ref": "DBR.No.CID.BC.2/20.16.056/2017-18",
+    "topic": "Ombudsman Scheme for Banking Services",
+    "status": "superseded",
+    "date": "2017-07-01",
+    "key_provision": "Customers can file complaints with the Banking Ombudsman for grievances not resolved by the bank within 30 days",
+    "category": "grievance_redressal"
+  },
+  {
+    "citation_id": "RBI/2021-22/180",
+    "circular_ref": "CEPD.CO.RBIOS.No.001/07.51.013/2021-22",
+    "topic": "Integrated Ombudsman Scheme 2021",
+    "status": "active",
+    "date": "2021-11-12",
+    "key_provision": "Single-point reference for complaint resolution against banks, NBFCs, and payment system operators through RBI Ombudsman",
+    "category": "grievance_redressal"
+  },
+  {
+    "citation_id": "RBI/2023-24/15",
+    "circular_ref": "DoR.CRE.REC.15/21.04.048/2023-24",
+    "topic": "Penal Charges on Loan Accounts",
+    "status": "active",
+    "date": "2023-08-18",
+    "key_provision": "Penal charges for non-compliance with loan terms must not be levied as penal interest but as reasonable charges on the loan account",
+    "category": "lending_practices"
+  },
+  {
+    "citation_id": "RBI/2024-25/78",
+    "circular_ref": "DoR.CRE.REC.78/08.12.001/2024-25",
+    "topic": "Draft Guidelines on Expected Credit Loss Framework",
+    "status": "draft",
+    "date": "2025-01-16",
+    "key_provision": "Banks to adopt forward-looking Expected Credit Loss model for provisioning instead of incurred loss model",
+    "category": "provisioning"
+  },
+  {
+    "citation_id": "RBI/2022-23/97",
+    "circular_ref": "DoR.CRE.REC.97/08.12.001/2022-23",
+    "topic": "Outsourcing of Financial Services by Banks",
+    "status": "active",
+    "date": "2022-12-14",
+    "key_provision": "Core decision-making functions including credit sanction must not be outsourced; material outsourcing requires Board approval",
+    "category": "outsourcing"
+  },
+  {
+    "citation_id": "SEBI/2024/LODR",
+    "circular_ref": "SEBI/HO/CFD/PoD2/CIR/P/2024/78",
+    "topic": "SEBI LODR Regulations",
+    "status": "active",
+    "date": "2024-06-20",
+    "key_provision": "SEBI regulates listed entities and securities markets — does NOT regulate bank lending or credit decisions",
+    "category": "securities_regulation"
+  }
+]
