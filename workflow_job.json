@@ -1,0 +1,119 @@
+{
+  "name": "VigilCore — Full Pipeline",
+  "description": "End-to-end credit risk monitoring: Bronze → Silver → Gold → Drift → Retrain → LLM Eval → Governance",
+  "parameters": [
+    {
+      "name": "pipeline_run_id",
+      "default": ""
+    }
+  ],
+  "tasks": [
+    {
+      "task_key": "01_bronze_ingestion",
+      "description": "Ingest Home Credit (307K rows) and German Credit (1K rows) into Delta Bronze layer",
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/VigilCore/notebooks/01_bronze_ingestion",
+        "base_parameters": {
+          "pipeline_run_id": "{{job.parameters.pipeline_run_id}}"
+        },
+        "source": "WORKSPACE"
+      },
+      "job_cluster_key": "VigilCore_cluster"
+    },
+    {
+      "task_key": "02_silver_feature_engineering",
+      "description": "Null imputation, anomaly handling, 6 engineered features, German Credit mapping",
+      "depends_on": [{ "task_key": "01_bronze_ingestion" }],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/VigilCore/notebooks/02_silver_feature_engineering",
+        "base_parameters": {
+          "pipeline_run_id": "{{job.parameters.pipeline_run_id}}"
+        },
+        "source": "WORKSPACE"
+      },
+      "job_cluster_key": "VigilCore_cluster"
+    },
+    {
+      "task_key": "03_gold_champion_model",
+      "description": "XGBoost training, SHAP analysis, MLflow logging, @Champion registration",
+      "depends_on": [{ "task_key": "02_silver_feature_engineering" }],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/VigilCore/notebooks/03_gold_champion_model",
+        "base_parameters": {
+          "pipeline_run_id": "{{job.parameters.pipeline_run_id}}"
+        },
+        "source": "WORKSPACE"
+      },
+      "job_cluster_key": "VigilCore_cluster"
+    },
+    {
+      "task_key": "04_drift_detection",
+      "description": "Impact-weighted PSI drift detection between Home Credit and German Credit",
+      "depends_on": [{ "task_key": "03_gold_champion_model" }],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/VigilCore/notebooks/04_drift_detection",
+        "base_parameters": {
+          "pipeline_run_id": "{{job.parameters.pipeline_run_id}}"
+        },
+        "source": "WORKSPACE"
+      },
+      "job_cluster_key": "VigilCore_cluster"
+    },
+    {
+      "task_key": "05_retraining_challenger",
+      "description": "Challenger retraining on augmented data, triple-gate promotion vs Champion",
+      "depends_on": [{ "task_key": "04_drift_detection" }],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/VigilCore/notebooks/05_retraining_challenger",
+        "base_parameters": {
+          "pipeline_run_id": "{{job.parameters.pipeline_run_id}}"
+        },
+        "source": "WORKSPACE"
+      },
+      "job_cluster_key": "VigilCore_cluster"
+    },
+    {
+      "task_key": "06_llm_eval_pipeline",
+      "description": "4-signal LLM evaluation: Factual Grounding, Regulation Validity, Coherence, Completeness",
+      "depends_on": [{ "task_key": "05_retraining_challenger" }],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/VigilCore/notebooks/06_llm_eval_pipeline",
+        "base_parameters": {
+          "pipeline_run_id": "{{job.parameters.pipeline_run_id}}"
+        },
+        "source": "WORKSPACE"
+      },
+      "job_cluster_key": "VigilCore_cluster"
+    },
+    {
+      "task_key": "07_governance_dashboard",
+      "description": "Unity Catalog registration, SQL views, governance report",
+      "depends_on": [{ "task_key": "06_llm_eval_pipeline" }],
+      "notebook_task": {
+        "notebook_path": "/Workspace/Repos/VigilCore/notebooks/07_governance_dashboard",
+        "base_parameters": {
+          "pipeline_run_id": "{{job.parameters.pipeline_run_id}}"
+        },
+        "source": "WORKSPACE"
+      },
+      "job_cluster_key": "VigilCore_cluster"
+    }
+  ],
+  "job_clusters": [
+    {
+      "job_cluster_key": "VigilCore_cluster",
+      "new_cluster": {
+        "spark_version": "15.4.x-scala2.12",
+        "node_type_id": "i3.xlarge",
+        "num_workers": 2,
+        "spark_conf": {
+          "spark.databricks.delta.preview.enabled": "true"
+        }
+      }
+    }
+  ],
+  "email_notifications": {
+    "on_failure": []
+  },
+  "max_concurrent_runs": 1
+}
